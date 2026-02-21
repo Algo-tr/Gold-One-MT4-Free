@@ -1,141 +1,208 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# Gold One MT4 - Professional Trading Indicator Website
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
+<div align="center">
+  <img src="public/gold-coin.png" alt="Gold One MT4 Logo" width="120" height="120">
+  
+  <h3>🔥 Best Offer – 25% Discount (Limited Time)</h3>
+  <p>Professional Gold Trading Indicator for MetaTrader 4</p>
+  
+  [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+</div>
 
-## ✨ Technology Stack
+---
 
-This scaffold provides a robust foundation built with:
+## 📖 About
 
-### 🎯 Core Framework
-- **⚡ Next.js 16** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
+Gold One MT4 is a professional-grade trading indicator designed specifically for gold (XAU/USD) trading on the MetaTrader 4 platform. With over 20 years of market experience backing its development, this indicator provides traders with precise entry and exit signals, advanced risk management features, and a comprehensive suite of tools to enhance trading performance.
 
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
+This repository contains the official marketing website for Gold One MT4, built with modern web technologies to provide an exceptional user experience.
 
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
+## ✨ Features
 
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Fetch** - Promise-based HTTP request
+### 🎯 Trading Features
+- **Advanced Signal Detection** - Proprietary algorithms for identifying high-probability trade setups
+- **Multi-Timeframe Analysis** - Works on M1, M5, M15, M30, H1, H4, and Daily charts
+- **Smart Risk Management** - Built-in stop loss and take profit recommendations
+- **Real-time Alerts** - Audio, visual, and push notifications
+- **Gold-Specific Optimization** - Exclusively calibrated for XAU/USD pairs
 
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
+### 🌐 Website Features
+- **Modern Design** - Clean, professional light theme with gold accents
+- **Fully Responsive** - Perfect display on all devices (desktop, tablet, mobile)
+- **Bilingual Support** - RTL and LTR layout support with Cairo font
+- **Smooth Animations** - Subtle, professional animations throughout
+- **SEO Optimized** - Proper metadata and semantic HTML
+- **Fast Performance** - Optimized loading with Next.js 15
 
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
+## 🛠️ Tech Stack
 
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
-
-## 🎯 Why This Scaffold?
-
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **📊 Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
-
-## 🚀 Quick Start
-
-```bash
-# Install dependencies
-bun install
-
-# Start development server
-bun run dev
-
-# Build for production
-bun run build
-
-# Start production server
-bun start
-```
-
-Open [http://localhost:3000](http://localhost:3000) to see your application running.
-
-## 🤖 Powered by Z.ai
-
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
-
-- **💻 Code Generation** - Generate components, pages, and features instantly
-- **🎨 UI Development** - Create beautiful interfaces with AI assistance  
-- **🔧 Bug Fixing** - Identify and resolve issues with intelligent suggestions
-- **📝 Documentation** - Auto-generate comprehensive documentation
-- **🚀 Optimization** - Performance improvements and best practices
-
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
+| Technology | Purpose |
+|------------|---------|
+| Next.js 15 | React framework with App Router |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Utility-first styling |
+| shadcn/ui | Beautiful UI components |
+| Cairo Font | Arabic & English typography |
 
 ## 📁 Project Structure
 
 ```
-src/
-├── app/                 # Next.js App Router pages
-├── components/          # Reusable React components
-│   └── ui/             # shadcn/ui components
-├── hooks/              # Custom React hooks
-└── lib/                # Utility functions and configurations
+gold-one-mt4/
+├── public/
+│   ├── gold-coin.png          # Logo/Favicon
+│   └── ...
+├── src/
+│   ├── app/
+│   │   ├── globals.css        # Global styles & CSS variables
+│   │   ├── layout.tsx         # Root layout with metadata
+│   │   └── page.tsx           # Main page component
+│   ├── components/
+│   │   ├── gold-one/
+│   │   │   ├── Header.tsx     # Navigation header
+│   │   │   ├── Hero.tsx       # Hero section with CTA
+│   │   │   ├── Features.tsx   # Features showcase
+│   │   │   ├── Testimonials.tsx # Customer reviews
+│   │   │   ├── Documentation.tsx # Installation guide
+│   │   │   ├── FAQ.tsx        # 25+ Q&A items
+│   │   │   ├── Pricing.tsx    # Pricing with Order Bump
+│   │   │   ├── Contact.tsx    # Contact form
+│   │   │   └── Footer.tsx     # Site footer
+│   │   └── ui/                # shadcn/ui components
+│   └── lib/
+│       └── utils.ts           # Utility functions
+├── package.json
+├── tailwind.config.ts
+└── README.md
 ```
 
-## 🎨 Available Features & Components
+## 🚀 Getting Started
 
-This scaffold includes a comprehensive set of modern web development tools:
+### Prerequisites
 
-### 🧩 UI Components (shadcn/ui)
-- **Layout**: Card, Separator, Aspect Ratio, Resizable Panels
-- **Forms**: Input, Textarea, Select, Checkbox, Radio Group, Switch
-- **Feedback**: Alert, Toast (Sonner), Progress, Skeleton
-- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination
-- **Overlay**: Dialog, Sheet, Popover, Tooltip, Hover Card
-- **Data Display**: Badge, Avatar, Calendar
+- Node.js 18+ installed
+- npm, yarn, or bun package manager
 
-### 📊 Advanced Data Features
-- **Tables**: Powerful data tables with sorting, filtering, pagination (TanStack Table)
-- **Charts**: Beautiful visualizations with Recharts
-- **Forms**: Type-safe forms with React Hook Form + Zod validation
+### Installation
 
-### 🎨 Interactive Features
-- **Animations**: Smooth micro-interactions with Framer Motion
-- **Drag & Drop**: Modern drag-and-drop functionality with DND Kit
-- **Theme Switching**: Built-in dark/light mode support
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Algo-tr/Gold-One-MT4-Free.git
+   cd Gold-One-MT4-Free
+   ```
 
-### 🔐 Backend Integration
-- **Authentication**: Ready-to-use auth flows with NextAuth.js
-- **Database**: Type-safe database operations with Prisma
-- **API Client**: HTTP requests with Fetch + TanStack Query
-- **State Management**: Simple and scalable with Zustand
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   # or
+   bun install
+   ```
 
-### 🌍 Production Features
-- **Internationalization**: Multi-language support with Next Intl
-- **Image Optimization**: Automatic image processing with Sharp
-- **Type Safety**: End-to-end TypeScript with Zod validation
-- **Essential Hooks**: 100+ useful React hooks with ReactUse for common patterns
+3. **Run the development server**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   bun dev
+   ```
 
-## 🤝 Get Started with Z.ai
+4. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-1. **Clone this scaffold** to jumpstart your project
-2. **Visit [chat.z.ai](https://chat.z.ai)** to access your AI coding assistant
-3. **Start building** with intelligent code generation and assistance
-4. **Deploy with confidence** using the production-ready setup
+## 📄 Pages & Sections
+
+### 🏠 Home Page Sections
+
+| Section | Description |
+|---------|-------------|
+| **Hero** | Eye-catching hero with 25% discount badge, price display, and CTAs |
+| **Features** | 4 main feature cards + additional features list |
+| **Testimonials** | 6 customer reviews with profit statistics |
+| **Documentation** | Tabbed installation and usage guide |
+| **FAQ** | 25+ categorized questions with search |
+| **Pricing** | Professional checkout with Order Bump |
+| **Contact** | Contact form and information |
+
+## 💰 Pricing
+
+### Limited Time Offer
+
+| Package | Original Price | Sale Price | Savings |
+|---------|---------------|------------|---------|
+| Gold One MT4 Source Code | $100.00 | **$75.00** | 25% OFF |
+
+### Order Bump Available
+Add Premium Support Pack for just **$22.00** extra:
+- Priority email support
+- Video tutorials
+- 1-on-1 setup assistance
+- Lifetime updates
+
+## 🔗 Links
+
+| Resource | URL |
+|----------|-----|
+| **Official Website** | [infinityalgoacademy.net](https://infinityalgoacademy.net) |
+| **Free Download** | [Get Free Version](https://infinityalgoacademy.net/item/gold-one-mt4-free-download/) |
+| **Purchase** | [Checkout Page](https://infinityalgoacademy.net/checkout/?fct_cart_hash=cf75fe51160b7ecd43e2e0a234909671) |
+| **GitHub** | [Repository](https://github.com/Algo-tr/Gold-One-MT4-Free) |
+
+## 💳 Payment Methods
+
+- **Stripe** - Credit/Debit Cards
+- **PayPal** - PayPal Account & Cards
+
+## 📞 Contact & Support
+
+| Channel | Details |
+|---------|---------|
+| **Website** | [infinityalgoacademy.net](https://infinityalgoacademy.net) |
+| **Email** | support@infinityalgoacademy.net |
+| **Support Hours** | 24/7 |
+
+## 🎨 Design Features
+
+### Color Palette
+- **Primary Gold**: `#D4AF37` - Classic gold color
+- **Accent Gold**: `#FFD700` - Bright gold highlight
+- **Navy Blue**: `#1a365d` - Professional contrast
+- **Background**: `#ffffff` - Clean white
+
+### Typography
+- **Font Family**: Cairo
+- **Weights**: 400 (Regular), 500 (Medium), 600 (Semi-Bold), 700 (Bold)
+- **RTL Support**: Full Arabic text support
+
+## 📋 Requirements for MT4 Indicator
+
+| Requirement | Minimum | Recommended |
+|-------------|---------|-------------|
+| MetaTrader 4 | Build 600+ | Latest Build |
+| Account Type | Any | ECN/Standard |
+| Minimum Deposit | $100 | $500+ |
+| Timeframes | M15-H4 | H1 |
+| Currency Pair | XAU/USD | XAU/USD |
+
+## ⚠️ Risk Disclaimer
+
+Trading foreign exchange carries a high level of risk and may not be suitable for all investors. Past performance is not indicative of future results. The high degree of leverage can work against you as well as for you. Before deciding to invest in foreign exchange you should carefully consider your investment objectives, level of experience, and risk appetite.
+
+## 📜 License
+
+This project is proprietary software owned by InfinityAlgo Academy. All rights reserved.
 
 ---
 
-Built with ❤️ for the developer community. Supercharged by [Z.ai](https://chat.z.ai) 🚀
+<div align="center">
+  <h4>© 2024 InfinityAlgo Academy. All Rights Reserved.</h4>
+  <p>
+    <a href="https://infinityalgoacademy.net">Website</a> •
+    <a href="https://infinityalgoacademy.net/item/gold-one-mt4-free-download/">Download</a> •
+    <a href="https://github.com/Algo-tr/Gold-One-MT4-Free">GitHub</a>
+  </p>
+</div>

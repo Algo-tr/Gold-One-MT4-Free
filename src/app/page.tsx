@@ -1,31 +1,25 @@
-'use client'
+import Header from "@/components/gold-one/Header";
+import Hero from "@/components/gold-one/Hero";
+import Features from "@/components/gold-one/Features";
+import Documentation from "@/components/gold-one/Documentation";
+import FAQ from "@/components/gold-one/FAQ";
+import Pricing from "@/components/gold-one/Pricing";
+import Testimonials from "@/components/gold-one/Testimonials";
+import Contact from "@/components/gold-one/Contact";
+import Footer from "@/components/gold-one/Footer";
 
 export default function Home() {
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      minHeight: '100vh',
-      gap: '2rem',
-      padding: '1rem'
-    }}>
-      <div style={{
-        position: 'relative',
-        width: '6rem',
-        height: '6rem'
-      }}>
-        <img
-          src="/logo.svg"
-          alt="Z.ai Logo"
-          style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'contain'
-          }}
-        />
-      </div>
-    </div>
-  )
+    <main className="min-h-screen bg-white">
+      <Header />
+      <Hero />
+      <Features />
+      <Testimonials />
+      <Documentation />
+      <FAQ />
+      <Pricing />
+      <Contact />
+      <Footer />
+    </main>
+  );
 }
